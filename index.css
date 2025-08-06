@@ -1,0 +1,371 @@
+.GasKvasComPDetskiiRisunokBorshch471 {
+    width: 102px;
+    height: 79px;
+    left: 370px;
+    top: 44px;
+    position: absolute;
+}
+
+.background {
+    width: 1942px;
+    height: 3690px;
+    position: relative;
+    background: #7ADDC5;
+}
+.restoraunt {
+    width: 629px;
+    height: 419px;
+    left: 1043px;
+    top: 55px;
+    position: absolute;
+}
+
+.back {
+    width: 1440px;
+    height: 502px;
+    left: 293px;
+    top: 3px;
+    position: absolute;
+    background: #51AD42;
+}
+h1 {
+    width: 119px;
+    height: 126px;
+    left: 302px;
+    top: 20px;
+    position: absolute;
+    color: #57DEF0;
+    font-size: 32px;
+    font-family: Jura;
+    font-weight: 500;
+    line-height: 37.86px;
+    word-wrap: break-word;
+}
+
+p {
+    color: #57DEF0;
+    font-size: 32px;
+    font-family: Jura;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+.kvadratik1 {
+    width: 356px;
+    height: 309px;
+    left: 302px;
+    top: 674px;
+    position: absolute;
+    background: #51AD42;
+}
+
+.kvadratik2 {
+    width: 355px;
+    height: 308px;
+    left: 658px;
+    top: 988px;
+    position: absolute;
+    background: #51AD42;
+}
+
+.kvadratik3 {
+    width: 350px;
+    height: 304px;
+    left: 1008px;
+    top: 679px;
+    position: absolute;
+    background: #51AD42;
+}
+
+.kvadratik4 {
+    width: 350px;
+    height: 304px;
+    left: 1358px;
+    top: 978px;
+    position: absolute;
+    background: #51AD42;
+}
+
+h3 {
+    width: 329px;
+    height: 123px;
+    left: 329px;
+    color: black;
+    font-size: 32px;
+    font-family: Jura;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+.first-natpis { 
+    width: 329px;
+    height: 123px;
+    left: 329px;
+    top: 830px;
+    position: absolute;
+    color: black;
+    font-size: 32px;
+    font-family: Jura;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+.profesionali {
+    width: 161px;
+    height: 160px;
+    left: 362px;
+    top: 679px;
+    position: absolute;
+}
+
+.tastyFood {
+    width: 200px;
+    height: 200px;
+    left: 733px;
+    top: 983px;
+    position: absolute;
+}
+
+.order {
+    width: 167px;
+    height: 167px;
+    left: 1449px;
+    top: 978px;
+    position: absolute;
+}
+
+
+.second-natpis {
+    width: 337px;
+    height: 91px;
+    left: 733px;
+    top: 1191px;
+    position: absolute;
+    color: black;
+    font-size: 32px;
+    font-family: Jura;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+
+
+.third-natpis {
+    width: 297px;
+    height: 59px;
+    left: 1038px;
+    top: 800px;
+    position: absolute;
+    color: black;
+    font-size: 32px;
+    font-family: Jura;
+    font-weight: 500;
+    word-wrap: break-word;
+    
+}
+.delivery{
+    width: 158px;
+    height: 158px;
+    left: 1107px;
+    top: 681px;
+    position: absolute;
+}
+
+.kvadratik5 {
+    width: 1040px;
+    height: 53px;
+    left: 493px;
+    top: 1428px;
+    position: absolute;
+    background: #51AD42;
+}
+
+.kvadratik6 {
+    width: 1040px;
+    height: 1361px;
+    left: 493px;
+    top: 1481px;
+    position: absolute;
+    background: #ADD6A6;
+}
+
+h2 {
+    color: #57DEF0;
+    font-size: 48px;
+    font-family: Jost;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+.menu {
+    width: 604px;
+    height: 71px;
+    left: 933px;
+    top: 1370px;
+    position: absolute;
+}
+
+.kvadratik7 {
+    width: 598px;
+    height: 211px;
+    left: 528px;
+    top: 1539px;
+    position: absolute;
+    background: #51AD42;
+}
+
+.kvadratik8 {
+    width: 598px;
+    height: 211px;
+    left: 901px;
+    top: 1808px;
+    position: absolute;
+    background: #51AD42;
+}
+
+.kvadratik9 {
+    width: 598px;
+    height: 211px;
+    left: 523px;
+    top: 2077px;
+    position: absolute;
+    background: #51AD42;
+}
+
+.pure {
+    width: 239px;
+    height: 172px;
+    left: 1235px;
+    top: 1828px;
+    position: absolute;
+}
+
+.specialisti {
+    width: 334px;
+    height: 89px;
+    left: 1364px;
+    top: 1100px;
+    position: absolute;
+    color: black;
+    font-size: 32px;
+    font-family: Jura;
+    font-weight: 500;
+    word-wrap: break-word;
+}
+
+.pastaOvoshi {
+    width: 248px;
+    height: 162px;
+    left: 536px;
+    top: 1568px;
+    position: absolute;
+}
+
+.pasta-natpis {
+    width: 240px;
+    height: 75px;
+    left: 830px;
+    top: 1570px;
+    position: absolute;
+}
+
+.pure-natpis {
+    width: 300px;
+    height: 135px;
+    left: 918px;
+    top: 1847px;
+    position: absolute;
+}
+
+.meatveg {
+    width: 260px;
+    height: 174px;
+    left: 536px;
+    top: 2096px;
+    position: absolute;
+}
+
+.meat-natpis {
+    width: 256px;
+    height: 140px;
+    left: 833px;
+    top: 2106px;
+    position: absolute;
+}
+
+.burgur {
+    width: 209px;
+    height: 183px;
+    left: 1265px;
+    top: 2360px;
+    position: absolute;
+}
+
+.pizza {
+    width: 260px;
+    height: 170px;
+    left: 536px;
+    top: 2632px;
+    position: absolute;
+}
+
+.burger-natpis {
+    width: 324px;
+    height: 115px;
+    left: 911px;
+    top: 2372px;
+    position: absolute;
+}
+
+.pizza-natpis {
+    width: 217px;
+    height: 139px;
+    left: 851px;
+    top: 2646px;
+    position: absolute;
+}
+
+.kvadratik13 {
+    width: 105px;
+    height: 43px;
+    left: 1021px;
+    top: 1707px;
+    position: absolute;
+    background: #61FF00;
+}
+
+.kvadratik14 {
+    width: 105px;
+    height: 43px;
+    left: 1021px;
+    top: 1976px;
+    position: absolute;
+    background: #61FF00;
+}
+
+.kvadratik15 {
+    width: 105px;
+    height: 43px;
+    left: 1016px;
+    top: 2245px;
+    position: absolute;
+    background: #61FF00;
+}
+
+.kvadratik16 {
+    width: 105px;
+    height: 43px;
+    left: 1018px;
+    top: 2514px;
+    position: absolute;
+    background: #61FF00;
+}
+
+.kvadratik17 {
+    width: 105px;
+    height: 43px;
+    left: 1013px;
+    top: 2781.50px;
+    position: absolute;
+    background: #61FF00;
+}
